@@ -1,0 +1,12 @@
+{
+  // Nombre del proyecto en Cloudflare. Será parte de la URL: convive.<tu-subdominio>.workers.dev
+  "name": "convive",
+  "compatibility_date": "2025-08-08",
+  // Sitio 100% estático: servimos la carpeta ./public como assets, sin código de Worker.
+  "assets": {
+    "directory": "./public",
+    // Sirve /inversores.html cuando se pide /inversores (URLs limpias)
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

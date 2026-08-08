@@ -1,0 +1,14 @@
+{
+  "name": "convive-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web de Convive — capa de transparencia con IA para comunidades de propietarios",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler deploy --temporary"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
