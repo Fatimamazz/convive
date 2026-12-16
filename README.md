@@ -9,7 +9,6 @@ Este repositorio contiene la web del proyecto: una página estática en HTML y C
 ## Qué hay en el repositorio
 
 - `public/index.html` — landing de producto
-- `public/inversores.html` — página para inversores
 - `public/404.html` — página de error para direcciones que no existen
 - `wrangler.jsonc` — configuración de despliegue en Cloudflare (Workers + assets estáticos)
 
